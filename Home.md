@@ -6,4 +6,4 @@ diveintoalgo는 매주 선정한 알고리즘 문제의 해답을 함께 공유�
 
 |날짜|문제|벌금자|
 |---|---|-----|
-|2/10|웨브바짐 - https://algospot.com/judge/problem/read/ZIMBABWE | |
+|2/11|웨브바짐 - https://algospot.com/judge/problem/read/ZIMBABWE | |
